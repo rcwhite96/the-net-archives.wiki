@@ -6,4 +6,5 @@
 
 /shelves - this brings the user to their shelves. they can add more shelves here.
 
-/shelves/:id -
+/shelves/:id - gives user a single shelf. They can edit and delete the shelf here.
+

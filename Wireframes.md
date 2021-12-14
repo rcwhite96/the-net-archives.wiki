@@ -1,4 +1,4 @@
-SPLASH
+SPLASH/LOGIN/SIGNUP
 
 ![](https://user-images.githubusercontent.com/82971338/146029544-e3c45862-e899-4466-9998-4816b6ded2ea.png)
 

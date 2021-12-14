@@ -120,3 +120,12 @@ As a user, I would like to be able to create, edit, and delete my own reviews on
 - [ ] a logged in user can post a review.
 - [ ] a logged in user can edit their own review.
 - [ ] a logged in user can delete their own review.
+
+***Status Functionality***
+**User Story**
+As a user, I would like to indicate if I have consumed, will consume, or in progress of consuming a piece of media.
+**Acceptance Criteria**
+- [ ] A user selects a status from a drop-down menu.
+- [ ] The menu has a "completed" status.
+- [ ] The menu has a "In progress" status.
+- [ ] The menu has a "For later" status.
